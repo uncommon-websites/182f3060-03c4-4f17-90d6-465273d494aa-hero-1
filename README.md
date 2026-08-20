@@ -1,0 +1,2 @@
+# 182f3060-03c4-4f17-90d6-465273d494aa-hero-1
+Hero section variant 1 for 182f3060-03c4-4f17-90d6-465273d494aa
